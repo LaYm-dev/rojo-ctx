@@ -19,7 +19,7 @@ Generic repository packers treat a Roblox codebase as flat files. In Rojo projec
 Requires Python 3.10+.
 
 ```bash
-git clone [https://github.com/LaYm-dev/rojo-ctx.git](https://github.com/LaYm-dev/rojo-ctx.git)
+git clone https://github.com/LaYm-dev/rojo-ctx.git
 cd rojo-ctx
 pip install -e .
 ```
